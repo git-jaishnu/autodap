@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "mode": "simulation",
+  "architecture": "ARMv7-M",
+  "core": "Cortex-M3",
+  "core_revision": "r1p1",
+  "has_fpu": false,
+  "dp_version": "DPv1",
+  "dp_designer": "ARM Ltd",
+  "ap_summary": "ARM Ltd MEM-AP AHB3-AP r1",
+  "vendor": "STMicroelectronics",
+  "family": "STM32F10x (Medium-Density)",
+  "device_id_hex": "0x410",
+  "device_rev_hex": "0x1003",
+  "flash_size_kb": 64,
+  "candidates": [
+    "STM32F103C8",
+    "STM32F103R8",
+    "STM32F103T8",
+    "STM32F101C8"
+  ],
+  "confidence": "MEDIUM-HIGH",
+  "confidence_reason": "Matched STMicroelectronics DBGMCU_IDCODE DEV_ID=0x410, core=Cortex-M3, and flash size=64 KB. Package/pinout variants share identical silicon IDs.",
+  "ambiguous": true,
+  "openocd_target_type": "cortex_m",
+  "suggested_chip_name": "stm32f10x",
+  "transport": "swd",
+  "adapter_speed_khz": 1000,
+  "raw_fingerprint": {
+    "target_name": "unknown.cpu",
+    "dpidr": 463475831,
+    "ap_idr": 343343121,
+    "ap_base": 3759140867,
+    "cpuid": 1092600369,
+    "mvfr0": 0,
+    "mvfr1": 0,
+    "rom_cidr": 2969899021,
+    "rom_pidr": 767171,
+    "dbgmcu_idcode": 268657680,
+    "flash_size_addr": 536868832,
+    "flash_size_kb": 64,
+    "access_ports": [
+      {
+        "index": 0,
+        "idr": 343343121,
+        "base": 3759140867
+      }
+    ],
+    "notes": [],
+    "dpidr_hex": "0x1ba01477",
+    "ap_idr_hex": "0x14770011",
+    "ap_base_hex": "0xe00ff003",
+    "cpuid_hex": "0x411fc231",
+    "mvfr0_hex": "0x00000000",
+    "mvfr1_hex": "0x00000000",
+    "rom_cidr_hex": "0xb105100d",
+    "rom_pidr_hex": "0x000bb4c3",
+    "dbgmcu_idcode_hex": "0x10036410",
+    "flash_size_addr_hex": "0x1ffff7e0"
+  },
+  "doc_references": [
+    "ARM ADIv5.2 Architecture Specification",
+    "ARMv7-M Architecture Reference Manual",
+    "ST RM0008 Section 31.6.1 (DBGMCU_IDCODE)"
+  ],
+  "warnings": [
+    "Exact part number is ambiguous (4 candidates share DEV_ID 0x410)."
+  ]
+}
